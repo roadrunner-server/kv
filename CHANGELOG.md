@@ -1,8 +1,7 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/kv/compare/v6.0.0...v6.0.1) (2026-12-23)
+## 6.0.1 (2026-12-23)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.1 release ([b455e10](https://github.com/roadrunner-server/kv/commit/b455e1031b9b5acbce4469424f209627c78cded2))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/api-go/v6` to `v6.1.0`, `github.com/roadrunner-server/api-plugins/v6` to `v6.0.0`, `github.com/roadrunner-server/endure/v2` to `v2.7.2`, `github.com/roadrunner-server/errors` to `v1.6.0`, OpenTelemetry packages (`otel`, `otel/sdk`, `otel/trace`) to `v1.48.0`, `golang.org/x/sys` to `v0.51.0`, and the Go toolchain to `go1.27.5`.
