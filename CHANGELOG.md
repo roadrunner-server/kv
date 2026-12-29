@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.0.2](https://github.com/roadrunner-server/kv/compare/v6.0.1...v6.0.2) (2026-12-29)
+## 6.0.2 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.2 release ([46b8117](https://github.com/roadrunner-server/kv/commit/46b8117ec46d1dedefed078764c013ea05e3dba2))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/endure/v2` to `v2.7.3`, `github.com/roadrunner-server/api-go/v6` to `v6.1.1`, and refresh test dependencies.
 
 ## 6.0.1 (2026-12-23)
 
