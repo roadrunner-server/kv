@@ -35,8 +35,8 @@ github.com/roadrunner-server/api-go/v6 v6.1.1 h1:V742DcQPNa/Ug66q10Z6KAn0F9nQSjC
 github.com/roadrunner-server/api-go/v6 v6.1.1/go.mod h1:4sIdKDPaqH4tXFTBzqM211ihexST9uhwLCRxu+2W4pU=
 github.com/roadrunner-server/api-plugins/v6 v6.0.0 h1:a8s4271vIeN+p7jXi+zsXjjjBPAuQ53Ki9Vf/BBEOyk=
 github.com/roadrunner-server/api-plugins/v6 v6.0.0/go.mod h1:2v4yUK5Kvbvq8C3IkDoBkuamq9h+7i/JLjyf7k1j5JM=
-github.com/roadrunner-server/boltdb/v6 v6.0.2 h1:S0UStfZMPKdPJIFCnVzVy3lQ1RmPCcFWLHYXKOIdwbo=
-github.com/roadrunner-server/boltdb/v6 v6.0.2/go.mod h1:wNg6dTUEZWSjnrLhlapvS9/21RdCAE/rbOSqatnX3v0=
+github.com/roadrunner-server/boltdb/v6 v6.0.3 h1:P0X4TlGztyyC00RZ+RVYHJRI7Y1pp67FndENQb38ln4=
+github.com/roadrunner-server/boltdb/v6 v6.0.3/go.mod h1:OZs+ZZAzzY4H+PXgSpoaog3F/VcTiertHPNicwMdSYs=
 github.com/roadrunner-server/config/v6 v6.0.2 h1:KUk9xscq+cEgNoRjT1Hadiv00G2ZAdoU2phONPSaCTk=
 github.com/roadrunner-server/config/v6 v6.0.2/go.mod h1:9H74Qxy/ivEYupKgLVOeFUFiMQL1fLXCEbecJapjDl8=
 github.com/roadrunner-server/endure/v2 v2.7.3 h1:yBvPPPSWLfmntPbUs6yJPKdnJgpp/Ci3gM++w4WyxUQ=
