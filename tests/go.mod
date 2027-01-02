@@ -12,7 +12,7 @@ require (
 	github.com/roadrunner-server/goridge/v4 v4.0.2
 	github.com/roadrunner-server/kv/v6 v6.0.1
 	github.com/roadrunner-server/logger/v6 v6.0.2
-	github.com/roadrunner-server/memcached/v6 v6.0.1
+	github.com/roadrunner-server/memcached/v6 v6.0.2
 	github.com/roadrunner-server/memory/v6 v6.0.3
 	github.com/roadrunner-server/rpc/v6 v6.1.1
 	github.com/stretchr/testify v1.12.1
