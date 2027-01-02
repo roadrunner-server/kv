@@ -49,8 +49,8 @@ github.com/roadrunner-server/logger/v6 v6.0.2 h1:c8afqbDGQd9N/GxhK1HAJ4tNeYfNqLt
 github.com/roadrunner-server/logger/v6 v6.0.2/go.mod h1:SkY2WbeXNeusTnNb/nFvH2Esqa8wS0eWxRCVvC8fP6A=
 github.com/roadrunner-server/memcached/v6 v6.0.1 h1:iJ7rdGx+MCQeJJfLt8nrGoS5dTj5iuJVd7ZLJKX/lIE=
 github.com/roadrunner-server/memcached/v6 v6.0.1/go.mod h1:CzECYuKm+Y3c82+OHWMqScoBM9OadIC81efW1P45/Ew=
-github.com/roadrunner-server/memory/v6 v6.0.3 h1:VTQ7yEGEEGcJk74spPen+zKX8WKhadeHuayzF5yRLIs=
-github.com/roadrunner-server/memory/v6 v6.0.3/go.mod h1:+aPogXSgzQghfwBmjv5gNBY/d00gC7HRqdAcCczUfzU=
+github.com/roadrunner-server/memory/v6 v6.0.4 h1:xEKdtBlvoKFyLQGlINLfcw5WLxKv3sbwZ+0lj4lpssI=
+github.com/roadrunner-server/memory/v6 v6.0.4/go.mod h1:1fSzbAwGBo8/Epe6Ve8AkJ8OAzkp0MBpJGZ3YN3aabM=
 github.com/roadrunner-server/rpc/v6 v6.1.1 h1:FGaDU4BnJKBiRRbeelvKYcxaU6CZ+MSUy3GZmDw6mKw=
 github.com/roadrunner-server/rpc/v6 v6.1.1/go.mod h1:M+JBIuldFrcwJg1YwRb+76xDHznorhJilTdZhAYfTt4=
 github.com/roadrunner-server/tcplisten v1.7.0 h1:CIUy/pARV3I2tUhu5Truc9d/3ukcHNB2XdBUssRzft8=
